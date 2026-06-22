@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Life Admin</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #2C3E6B;
+      --bg: #F5F0EA;
+      --card: #FFFFFF;
+      --text: #1A1714;
+      --muted: #8A8480;
+      --green: #7A9E7E;
+      --radius: 16px;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+    header {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 48px 24px 40px;
+      margin: 0 -16px 40px;
+    }
+    header h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; }
+    header p { margin-top: 8px; opacity: 0.75; font-size: 15px; }
+    .container { max-width: 720px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    h2 { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+    h3 { font-size: 15px; font-weight: 700; margin: 16px 0 6px; }
+    p { margin-bottom: 12px; font-size: 15px; }
+    ul, ol { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; font-size: 15px; }
+    a { color: var(--navy); }
+    .contact-btn {
+      display: inline-block;
+      background: var(--navy);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 12px 28px;
+      border-radius: 99px;
+      margin-top: 8px;
+    }
+    .contact-btn:hover { opacity: 0.9; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 99px;
+      margin-right: 6px;
+      background: var(--navy);
+      color: white;
+    }
+    .meta { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1C1A17; --card: #2B2720; --text: #F0EBE3; }
+      body { background: var(--bg); color: var(--text); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🏠 Life Admin</h1>
+    <p>Help &amp; Support</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Getting Started</h2>
+      <p>Welcome to Life Admin — your household command centre. Here's how to get set up quickly:</p>
+      <ol>
+        <li>Open the app and complete the onboarding to create or join a household.</li>
+        <li>Add your family members in the <strong>Family</strong> tab.</li>
+        <li>Set up reminders for bills, renewals, and appointments in the <strong>Reminders</strong> tab.</li>
+        <li>Scan and store important documents using the camera icon in <strong>Documents</strong>.</li>
+        <li>Invite your partner or family members to join your household via the <strong>Profile → Household</strong> QR code.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How do I invite someone to my household?</h3>
+      <p>Go to <strong>Profile → Household → Share Household</strong> and share the QR code or join link. The other person opens the link on their device and taps "Join Household".</p>
+
+      <h3>Why can't the other person scan the QR code?</h3>
+      <p>Ensure both devices are connected to the internet and signed into iCloud. If the QR was generated a while ago, generate a fresh one from <strong>Profile → Reconnect Sharing</strong>.</p>
+
+      <h3>My data isn't syncing across devices</h3>
+      <p>Make sure both devices are signed into the same iCloud account (for personal data) or have accepted the household invitation (for shared data). Go to <strong>Settings → [your name] → iCloud</strong> and ensure Life Admin is toggled on.</p>
+
+      <h3>How do I cancel my Premium subscription?</h3>
+      <p>Go to <strong>iPhone Settings → [your name] → Subscriptions → Life Admin Premium</strong> and tap "Cancel Subscription". Your access continues until the end of the current billing period.</p>
+
+      <h3>Can I export my data?</h3>
+      <p>Yes. Go to <strong>Profile → Settings → Export Data</strong> to download a copy of your household data.</p>
+
+      <h3>How do I delete all my data?</h3>
+      <p>Go to <strong>Profile → Settings → Delete All Data</strong>. This is irreversible. You can also remove Life Admin's iCloud storage from <strong>iPhone Settings → [your name] → iCloud → Manage Account Storage</strong>.</p>
+
+      <h3>Notifications aren't appearing</h3>
+      <p>Check that notifications are enabled: <strong>iPhone Settings → Life Admin → Notifications → Allow Notifications</strong>. You can also manage notification preferences within the app under <strong>Profile → Notification Preferences</strong>.</p>
+
+      <h3>The app is asking for camera permission</h3>
+      <p>Camera access is needed to scan documents and receipts. You can grant this in <strong>iPhone Settings → Life Admin → Camera → Allow</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact Support</h2>
+      <p>Can't find the answer you need? We're happy to help. Send us an email and we'll aim to respond within 1–2 business days.</p>
+      <a class="contact-btn" href="mailto:support@smilepineapple.dev">Email Support</a>
+    </div>
+
+    <div class="card">
+      <h2>Privacy Policy</h2>
+      <p>Read our full Privacy Policy to understand how your data is handled.</p>
+      <p><a href="../privacy/">View Privacy Policy →</a></p>
+    </div>
+
+    <p class="meta">© 2026 SmilePineapple. All rights reserved.</p>
+  </div>
+</body>
+</html>

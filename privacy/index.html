@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Life Admin</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #2C3E6B;
+      --bg: #F5F0EA;
+      --card: #FFFFFF;
+      --text: #1A1714;
+      --muted: #8A8480;
+      --border: #E5E0D8;
+      --radius: 16px;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+    header {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 48px 24px 40px;
+      margin: 0 -16px 40px;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      margin-top: 8px;
+      opacity: 0.75;
+      font-size: 15px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    p { margin-bottom: 12px; font-size: 15px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; font-size: 15px; }
+    a { color: var(--navy); }
+    .badge {
+      display: inline-block;
+      background: var(--navy);
+      color: white;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 8px;
+    }
+    .meta {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1C1A17;
+        --card: #2B2720;
+        --text: #F0EBE3;
+        --muted: #8A8480;
+        --border: #3A3530;
+      }
+      body { background: var(--bg); color: var(--text); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🏠 Life Admin</h1>
+    <p>Privacy Policy</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <span class="badge">Last updated: June 2026</span>
+      <h2>Overview</h2>
+      <p>Life Admin ("the App", "we", "us") is a household management application built for iOS. This policy explains what data we collect, how we use it, and how it is protected.</p>
+      <p>We are committed to protecting your privacy. Life Admin is designed to keep your data on your devices and in your private iCloud account — not on our servers.</p>
+    </div>
+
+    <div class="card">
+      <h2>Data We Collect</h2>
+      <p>Life Admin collects and stores the following data, <strong>entirely within your iCloud account (CloudKit)</strong>:</p>
+      <ul>
+        <li>Household name and join code</li>
+        <li>Family member names, roles, dates of birth, school and medical notes</li>
+        <li>Reminders, to-do items, calendar events, and noticeboard messages</li>
+        <li>Subscription names, costs, and renewal dates</li>
+        <li>Document metadata (names, expiry dates, categories)</li>
+        <li>Appliance names, purchase dates, and warranty information</li>
+        <li>Document images captured via the camera (stored in iCloud)</li>
+        <li>App preferences (currency, theme, notification settings)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>How Your Data Is Stored</h2>
+      <p>All data is stored in <strong>Apple's CloudKit</strong> under your personal Apple ID. We do not operate our own servers and have no direct access to your data.</p>
+      <p>Household members you invite can access shared household data (reminders, calendar, chat, noticeboard, to-do list). Personal data such as individual medical notes remains visible only to you.</p>
+    </div>
+
+    <div class="card">
+      <h2>Camera &amp; Photos</h2>
+      <p>The App requests camera access to scan documents, receipts, warranties, and manuals. Captured images are stored in your private iCloud container and are not transmitted to any third party.</p>
+      <p>The App requests photo library access solely to allow you to select existing images for document scanning.</p>
+    </div>
+
+    <div class="card">
+      <h2>Calendar Access</h2>
+      <p>The App requests read access to Apple Calendar to display your existing events in the Family Timeline view. We do not write to or modify your Apple Calendar, and calendar data is never stored on external servers.</p>
+    </div>
+
+    <div class="card">
+      <h2>Push Notifications</h2>
+      <p>With your permission, the App sends local and remote push notifications for reminders, subscription renewals, and household events. Notification payloads are delivered via Apple Push Notification Service (APNs) and contain only identifiers — no personal data.</p>
+    </div>
+
+    <div class="card">
+      <h2>Analytics &amp; Tracking</h2>
+      <p>Life Admin does <strong>not</strong> include third-party analytics SDKs, advertising networks, or tracking tools. We do not sell, rent, or share your data with any third party.</p>
+    </div>
+
+    <div class="card">
+      <h2>Subscriptions (StoreKit)</h2>
+      <p>Premium subscriptions are processed entirely through Apple's App Store and StoreKit. We do not receive your payment details. Transaction identifiers provided by Apple are stored locally to verify subscription status.</p>
+    </div>
+
+    <div class="card">
+      <h2>Children's Privacy</h2>
+      <p>Life Admin is designed for use by adults managing a household. The App is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+    </div>
+
+    <div class="card">
+      <h2>Data Deletion</h2>
+      <p>You can delete all app data at any time from <strong>Profile → Settings → Delete All Data</strong>. This removes all records from your CloudKit container. Deleting the App from your device also removes locally cached data.</p>
+      <p>To delete your iCloud data permanently, go to <strong>Settings → [your name] → iCloud → Manage Account Storage</strong> and remove Life Admin's storage.</p>
+    </div>
+
+    <div class="card">
+      <h2>GDPR (UK &amp; EU Users)</h2>
+      <p>If you are located in the UK or EU, you have the right to access, rectify, and erase your personal data. Since all data is stored in your own iCloud account, you have full control at all times via Apple's privacy tools.</p>
+      <p>For any data-related requests, contact us at the address below.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact Us</h2>
+      <p>If you have questions about this Privacy Policy, please contact us:</p>
+      <p><strong>Email:</strong> <a href="mailto:support@smilepineapple.dev">support@smilepineapple.dev</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/Smilepineapple" target="_blank">github.com/Smilepineapple</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Changes to This Policy</h2>
+      <p>We may update this policy from time to time. The "Last updated" date at the top of this page will reflect any changes. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <p class="meta">© 2026 SmilePineapple. All rights reserved.</p>
+  </div>
+</body>
+</html>
